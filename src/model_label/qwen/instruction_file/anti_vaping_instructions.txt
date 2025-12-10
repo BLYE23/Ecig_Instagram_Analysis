@@ -1,0 +1,23 @@
+Warning sign: "If the image contains a warning sign, caution label, or health advisory related to vaping, respond with 1. Otherwise, respond with 0."
+
+Comparison element: "If the image compares people who vape and who don’t vape (e.g., side-by-side images, transformation comparisons), respond with 1. Otherwise, respond with 0."
+
+Cessation milestone/announcement: "If the image mentions or celebrates someone quitting vaping or achieving a milestone in reducing vaping, respond with 1. Otherwise, respond with 0."
+
+Scary picture (skeleton, lung, face): "If the image uses frightening or graphic imagery (e.g., diseased lungs, damaged faces, skeletons) to show the effects of vaping, respond with 1. Otherwise, respond with 0."
+
+Health risk of vaping: "If the image explicitly highlights the health risks, dangers, or consequences of vaping, respond with 1. Otherwise, respond with 0."
+
+Government/health organization (message/logo): "If the image includes content from an official health or government organization (e.g., logos, stamps, campaign ownership), respond with 1. Otherwise, respond with 0."
+
+Encouragement: "If the image includes positive motivational messages encouraging people to avoid or quit vaping, respond with 1. Otherwise, respond with 0."
+
+E-cig product/device (in anti-vaping context): "If an e-cigarette or vaping device is shown in a negative or anti-vaping context (e.g., crossed out, marked harmful), respond with 1. Otherwise, respond with 0."
+
+Leaderboard: "If the image shows a leaderboard, ranking, or progress board about quitting vaping, respond with 1. Otherwise, respond with 0."
+
+Quitting strategy: "If the image presents a specific method, strategy, or help resource to quit vaping (e.g., hotlines, therapy, patches), respond with 1. Otherwise, respond with 0."
+
+If campaign: "If the image is explicitly part of a campaign (e.g., shows campaign name, hashtag, event label), respond with 1. Otherwise, respond with 0."
+
+Hospital/patients: "If the image depicts a hospital setting or shows patients possibly affected by vaping, respond with 1. Otherwise, respond with 0."

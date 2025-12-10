@@ -1,0 +1,12 @@
+pandas
+numpy
+emoji
+pillow
+open_clip_torch
+torch
+torchvision
+regex
+ftfy
+tqdm
+requests
+openpyxl

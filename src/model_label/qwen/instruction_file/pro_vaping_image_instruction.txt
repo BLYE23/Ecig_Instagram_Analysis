@@ -1,0 +1,49 @@
+Relevant: "If this image is related to e-cigarettes or vaping in any way, including visual cues, devices, clouds, or context, respond with 1. Otherwise, respond with 0."
+
+Sexual/attractive body image: "If the image includes sexual or suggestive content emphasizing attractiveness or body exposure (e.g., visible cleavage, bare chest, seductive poses), respond with 1. Otherwise, respond with 0."
+
+Animals: "If this image includes one or more visible animals, whether real, illustrated, or stylized, respond with 1. Otherwise, respond with 0."
+
+Plants/flowers: "If this image includes any visible flowers, trees, leaves, or other botanical elements, either natural or illustrated, respond with 1. Otherwise, respond with 0."
+
+Food: "If the image contains any food item(s), such as snacks, meals, desserts, or edible items, respond with 1. Otherwise, respond with 0."
+
+Fruit: "If the image explicitly shows fruit (e.g., apple, banana, berries), respond with 1. Otherwise, respond with 0."
+
+Beverage: "If the image includes a visible drink (e.g., coffee, soda, water, beer), respond with 1. Otherwise, respond with 0."
+
+Perspective/focus: "If the image contains a clearly highlighted or visually dominant subject—even among multiple items—respond with 1. This includes cases where one element appears more prominent, in focus, or purposefully emphasized through composition (e.g., size, sharpness, contrast, or position). If no subject stands out, or if the image appears blurry, unfocused, or lacks an intended point of interest, respond with 0."
+
+Social event/nightlife: "If the image depicts a social event or nightlife context such as a party, club, concert, or celebration with multiple people interacting in a lively setting, respond with 1. Otherwise, respond with 0."
+
+Polysubstance: "If the image shows or implies the use of more than one substance (e.g., a person holding both an alcoholic beverage and a vape, or combining drugs), respond with 1. If there is only one identifiable substance or none, respond with 0."
+
+Holiday event/themed: "If the image references or visually represents a holiday or festive occasion (e.g., Christmas decorations, Halloween costumes, New Year’s fireworks), respond with 1. Otherwise, respond with 0."
+
+Meme: "If the image contains meme-style content, such as overlaid text for humor, popular meme formats, or internet-style satirical visuals, respond with 1. Otherwise, respond with 0."
+
+Sports: "If the image includes sports activities, athletes, sports equipment, jerseys, or stadiums that clearly reference an athletic context, respond with 1. Otherwise, respond with 0."
+
+Exercise/yoga: "If the image depicts exercise routines, gym environments, yoga sessions, fitness poses, or activewear used for workouts, respond with 1. Otherwise, respond with 0."
+
+Testimonials: "If the image presents personal stories, user testimonials, or endorsements (e.g., quotes or captions describing personal experiences), especially in the context of vaping or lifestyle, respond with 1. Otherwise, respond with 0."
+
+Statistical element: "If the image contains visual statistical elements such as graphs, bar charts, pie charts, numerical data, or infographics, respond with 1. Otherwise, respond with 0."
+
+People count: "Count and enter the number of people visibly present in the image. Only include human figures that are fully or partially visible and identifiable as people. If there are more than 5 people, enter "5+" instead of the exact number. Enter a number such as 0, 1, 2, 3, 4, 5, or 5+."
+
+People gender: "Identify the perceived gender composition of the people in the image. Respond with: -1 if no people are visible, 0 if all visible people appear male, 1 if all appear female, 2 if both male and female individuals are present."
+
+Age: "Estimate the general perceived age group in the image. If multiple people are present, use the age of the youngest visible person. Respond with: -1 for no people, 0 for underage (anyone under 21), 1 for adults (21+)."
+
+Background setting: "Assess the general setting of the image and respond with: -1 (not detectable), 0 (outdoor), 1 (private indoor), 2 (public indoor), 3 (inside a car), or 4 (shop/store), using this reference: car, public space (lot of people, club, studio, indoor and outdoor, medical building, restaurant, spacecraft, and other), private space (bathroom, bedroom, home, kitchen, room, office), outside (beach, forest, garden, natural, space, campus, cave, urban, natural environment), shop (shop, vape shop), or not detectable."
+
+News/papers/social media: "If the image references or visually includes content from news media (e.g., newspapers, headlines, TV news) or social media platforms (e.g., interfaces, logos, user feeds), respond with 1. Otherwise, respond with 0."
+
+Product / non-product: "If the image includes a vaping-related product (device, juice, cartridge), respond with 1. Otherwise, respond with 0."
+
+Promotion or not: "If the image promotes or advertises a vaping product through pricing, discounts, slogans, endorsements, or marketing style (e.g., clean product shots, appealing packaging), respond with 1. If it includes a product but not for promotion, respond with 0. If there is no product present at all, respond with -1."
+
+Product type: "If a product is visible in the image, label its type as follows: 1 for e-cig device, 2 for e-liquid/juice, 3 for both. If no product is shown, label as 0."
+
+Package: "If the image includes packaging related to vaping products (e.g., branded boxes, kits, juice bottle boxes), respond with 1. Otherwise, respond with 0."

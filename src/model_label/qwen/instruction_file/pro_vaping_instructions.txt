@@ -1,0 +1,7 @@
+Product / non-product: "If the image includes a vaping-related product (device, juice, cartridge), respond with 1. Otherwise, respond with 0."
+
+Promotion or not: "If the image promotes or advertises a vaping product through pricing, discounts, slogans, endorsements, or marketing style (e.g., clean product shots, appealing packaging), respond with 1. If it includes a product but not for promotion, respond with 0. If there is no product present at all, respond with -1."
+
+Product type: "If a product is visible in the image, label its type as follows: 1 for e-cig device, 2 for e-liquid/juice, 3 for both. If no product is shown, label as 0."
+
+Package: "If the image includes packaging related to vaping products (e.g., branded boxes, kits, juice bottle boxes), respond with 1. Otherwise, respond with 0."

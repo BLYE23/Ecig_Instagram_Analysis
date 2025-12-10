@@ -1,0 +1,10 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.3
+html5lib>=1.1
+urllib3>=1.26.18
+pandas>=2.0.0
+openpyxl>=3.1.0
+chardet>=5.2.0
+xlrd>=2.0.1
+selenium>=4.15.0

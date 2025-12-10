@@ -1,0 +1,12 @@
+pro-vaping: 4 features 200 images
+one by one prompt: 800 predictions: 39 min  3s/prediction 11.7s/image
+combined_prompt: 200 predictions: 9 min  2.7s/prediction 2.7s/image
+
+anti-vaping: 12 features 200 images
+one by one prompt: 2400 predictions: 135 min 3.4s/prediction 40.5s/image
+combined_prompt: 200 predictions: 13 min  3.9s/prediction 3.9s/image
+
+
+general: 20 features 400 images
+one by one prompt: 2800 predictions: 178 min 3.8s/prediction 26.7s/image
+combined_prompt: 400 predictions: 22 min  3.3s/prediction 3.3s/image
